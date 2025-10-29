@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MGNREGA Jharkhand Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🌾 MGNREGA - Jharkhand Dashboard</h1>
+    <p>Real-time overview of district-wise performance</p>
+  </header>
+
+  <main class="container">
+    <section class="selector">
+      <label for="district">Select District:</label>
+      <select id="district">
+        <option value="">-- Choose District --</option>
+      </select>
+    </section>
+
+    <section id="highlight" class="highlight hidden">
+      <h2>🏆 Top Performing District: <span id="topDistrict"></span></h2>
+    </section>
+
+    <section id="dataSection" class="hidden fade-in">
+      <div class="cards">
+        <div class="card">
+          <h3>Total Workers</h3>
+          <p id="workers">-</p>
+        </div>
+        <div class="card">
+          <h3>Households Worked</h3>
+          <p id="households">-</p>
+        </div>
+        <div class="card">
+          <h3>Person-Days</h3>
+          <p id="persondays">-</p>
+        </div>
+        <div class="card">
+          <h3>Expenditure</h3>
+          <p id="expenditure">-</p>
+        </div>
+      </div>
+
+      <div class="chart-container">
+        <canvas id="chart"></canvas>
+      </div>
+
+      <div class="table-container">
+        <h3>📊 District Comparison</h3>
+        <table id="dataTable">
+          <thead>
+            <tr>
+              <th>District</th>
+              <th>Total Workers</th>
+              <th>Households</th>
+              <th>Person-Days</th>
+              <th>Expenditure (₹)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="updated">
+        <p>Last Updated: <span id="updateTime"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Jharkhand MGNREGA | Mock Data Demo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

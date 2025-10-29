@@ -1,0 +1,16 @@
+{
+  "states": [
+    {
+      "name": "Bihar",
+      "districts": ["Patna", "Gaya", "Muzaffarpur"]
+    },
+    {
+      "name": "Uttar Pradesh",
+      "districts": ["Lucknow", "Varanasi", "Kanpur"]
+    },
+    {
+      "name": "Madhya Pradesh",
+      "districts": ["Bhopal", "Indore", "Jabalpur"]
+    }
+  ]
+}
